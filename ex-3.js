@@ -12,3 +12,5 @@ const employees = [
 ];
 
 // Start coding here
+employees[1]["hobbies"].push('Watching basketbal')
+console.log(employees[1])
